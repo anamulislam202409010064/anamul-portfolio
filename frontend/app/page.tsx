@@ -1,6 +1,8 @@
 
 import Image from "next/image";
 
+const resumePath = "/documents/Anamul_Islam_Resume.pdf";
+
 const navigation = [
   { name: "Home", href: "#home" },
   { name: "About", href: "/about" },
@@ -8,6 +10,7 @@ const navigation = [
   { name: "Projects", href: "#projects" },
   { name: "Experience", href: "#experience" },
   { name: "Activities", href: "#activities" },
+  { name: "Resume", href: "#resume" },
   { name: "Contact", href: "#contact" },
 ];
 
@@ -207,6 +210,26 @@ export default function Home() {
                 className="rounded-full border border-white/20 px-7 py-3.5 font-semibold transition hover:border-cyan-400 hover:text-cyan-300"
               >
                 Contact Me
+              </a>
+            </div>
+
+            {/* RESUME BUTTONS */}
+            <div className="mt-5 flex flex-wrap gap-4">
+              <a
+                href={resumePath}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-cyan-400/50 bg-cyan-400/10 px-6 py-3 font-semibold text-cyan-300 transition hover:bg-cyan-400 hover:text-slate-950"
+              >
+                View My Resume ↗
+              </a>
+
+              <a
+                href={resumePath}
+                download="Anamul_Islam_Resume.pdf"
+                className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 font-semibold text-white transition hover:border-violet-400 hover:text-violet-300"
+              >
+                ↓ Download Resume
               </a>
             </div>
 
@@ -656,6 +679,61 @@ export default function Home() {
               <h3 className="text-xl font-bold">Cybersecurity Certification</h3>
               <p className="mt-3 leading-7 text-gray-400">
                 Cisco Academy Cybersecurity certificate, 2022.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* RESUME */}
+      <section
+        id="resume"
+        className="border-t border-white/10 px-6 py-24"
+      >
+        <div className="mx-auto max-w-5xl">
+          <div className="relative overflow-hidden rounded-[2rem] border border-cyan-400/20 bg-gradient-to-br from-[#12263b] via-[#11172b] to-[#24183b] p-8 text-center sm:p-14">
+            <div className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full bg-cyan-400/10 blur-3xl" />
+
+            <div className="relative">
+              <p className="text-sm font-bold uppercase tracking-[0.3em] text-cyan-300">
+                Professional Profile
+              </p>
+
+              <div className="mx-auto mt-8 flex h-20 w-20 items-center justify-center rounded-2xl border border-cyan-400/30 bg-cyan-400/10 text-4xl">
+                📄
+              </div>
+
+              <h2 className="mt-7 text-4xl font-black sm:text-5xl">
+                My <span className="text-cyan-300">Resume.</span>
+              </h2>
+
+              <p className="mx-auto mt-5 max-w-2xl leading-8 text-gray-300">
+                Explore my academic background, professional experience,
+                leadership journey, skills, and achievements in my
+                professional resume.
+              </p>
+
+              <div className="mt-9 flex flex-wrap justify-center gap-4">
+                <a
+                  href={resumePath}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 px-8 py-4 font-bold text-slate-950 transition hover:scale-105"
+                >
+                  View Full Resume ↗
+                </a>
+
+                <a
+                  href={resumePath}
+                  download="Anamul_Islam_Resume.pdf"
+                  className="rounded-full border border-white/30 px-8 py-4 font-semibold text-white transition hover:border-cyan-400 hover:text-cyan-300"
+                >
+                  ↓ Download PDF
+                </a>
+              </div>
+
+              <p className="mt-6 text-xs text-gray-500">
+                Anamul Islam · Professional Resume · PDF
               </p>
             </div>
           </div>
