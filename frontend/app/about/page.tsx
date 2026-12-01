@@ -1,4 +1,22 @@
 
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "About Me",
+  description:
+    "Learn about Anamul Islam, a Bangladeshi Software Engineering student, former youth leader, and international volunteer based in Kuala Lumpur, Malaysia. Discover his biography, values, leadership journey, and Anamulfied.",
+  alternates: {
+    canonical: "/about",
+  },
+  openGraph: {
+    title: "About Anamul Islam | Biography & Journey",
+    description:
+      "Discover Anamul Islam's story, values, leadership experiences, international volunteering, and journey beyond the CV.",
+    url: "/about",
+    type: "profile",
+  },
+};
+
 const navigation = [
   { name: "Home", href: "/#home" },
   { name: "About", href: "/about" },
@@ -137,18 +155,28 @@ export default function AboutPage() {
   return (
     <main className="min-h-screen overflow-hidden bg-[#080b16] text-white selection:bg-cyan-400/30 selection:text-cyan-100">
       {/* NAVIGATION */}
+      
+      {/* NAVIGATION */}
       <header className="sticky top-0 z-50 border-b border-white/[0.08] bg-[#080b16]/90 backdrop-blur-2xl">
-        <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8">
-          <a href="/" className="text-2xl font-black tracking-tight">
+        <nav
+          aria-label="Main navigation"
+          className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8"
+        >
+          <a
+            href="/"
+            className="shrink-0 text-2xl font-black tracking-tight"
+          >
             Anamul<span className="text-cyan-400">.</span>
           </a>
 
-          <div className="hidden items-center gap-6 text-sm text-gray-400 lg:flex">
+          {/* Desktop Navigation */}
+          <div className="hidden items-center gap-5 text-sm text-gray-400 xl:flex">
             {navigation.map((item) => (
               <a
                 key={item.name}
                 href={item.href}
-                className={`transition duration-300 hover:text-cyan-300 ${
+                aria-current={item.name === "About" ? "page" : undefined}
+                className={`whitespace-nowrap transition duration-300 hover:text-cyan-300 ${
                   item.name === "About"
                     ? "font-semibold text-cyan-300"
                     : ""
@@ -159,31 +187,54 @@ export default function AboutPage() {
             ))}
           </div>
 
+          {/* Desktop Contact */}
           <a
             href="/#contact"
-            className="rounded-full border border-cyan-400/40 bg-cyan-400/[0.06] px-5 py-2.5 text-sm font-semibold text-cyan-300 transition duration-300 hover:border-cyan-300 hover:bg-cyan-400 hover:text-slate-950"
+            className="hidden rounded-full border border-cyan-400/40 bg-cyan-400/[0.06] px-5 py-2.5 text-sm font-semibold text-cyan-300 transition duration-300 hover:bg-cyan-400 hover:text-slate-950 sm:inline-flex"
           >
-            Let's Talk <span className="ml-1">↗</span>
+            Let's Talk ↗
           </a>
-        </nav>
 
-        {/* MOBILE NAVIGATION */}
-        <div className="overflow-x-auto border-t border-white/[0.05] px-5 py-3 lg:hidden">
-          <div className="mx-auto flex w-max gap-6 text-xs text-gray-400">
-            {navigation.map((item) => (
-              <a
-                key={item.name}
-                href={item.href}
-                className={`whitespace-nowrap transition hover:text-cyan-300 ${
-                  item.name === "About" ? "font-bold text-cyan-300" : ""
-                }`}
-              >
-                {item.name}
-              </a>
-            ))}
+          {/* Mobile Menu */}
+          <div className="relative xl:hidden">
+            <details className="group">
+              <summary className="flex cursor-pointer list-none items-center gap-2 rounded-full border border-cyan-400/40 px-4 py-2.5 text-sm font-semibold text-cyan-300 [&::-webkit-details-marker]:hidden">
+                Menu
+                <span className="transition-transform group-open:rotate-180">
+                  ↓
+                </span>
+              </summary>
+
+              <div className="absolute right-0 top-full mt-3 w-64 rounded-2xl border border-white/10 bg-[#101729] p-3 shadow-2xl">
+                <div className="flex flex-col gap-1">
+                  {navigation.map((item) => (
+                    <a
+                      key={item.name}
+                      href={item.href}
+                      aria-current={item.name === "About" ? "page" : undefined}
+                      className={`rounded-xl px-4 py-3 text-sm transition hover:bg-cyan-400/10 hover:text-cyan-300 ${
+                        item.name === "About"
+                          ? "font-bold text-cyan-300"
+                          : "text-gray-300"
+                      }`}
+                    >
+                      {item.name}
+                    </a>
+                  ))}
+
+                  <a
+                    href="/#contact"
+                    className="mt-2 rounded-xl bg-cyan-400 px-4 py-3 text-center text-sm font-bold text-slate-950"
+                  >
+                    Let's Talk ↗
+                  </a>
+                </div>
+              </div>
+            </details>
           </div>
-        </div>
+        </nav>
       </header>
+
 
       {/* HERO */}
       <section className="relative isolate overflow-hidden border-b border-white/[0.06] bg-[#0a1020] px-6 py-28 sm:py-36">

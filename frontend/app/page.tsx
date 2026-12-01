@@ -138,32 +138,79 @@ export default function Home() {
   return (
     <main className="min-h-screen overflow-hidden bg-[#080b16] text-white">
       {/* NAVIGATION */}
-      <header className="sticky top-0 z-50 border-b border-white/10 bg-[#080b16]/85 backdrop-blur-xl">
-        <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
-          <a href="#home" className="text-2xl font-black tracking-tight">
+      
+      {/* NAVIGATION */}
+      <header className="sticky top-0 z-50 border-b border-white/10 bg-[#080b16]/90 backdrop-blur-xl">
+        <nav
+          aria-label="Main navigation"
+          className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6"
+        >
+          <a
+            href="#home"
+            className="shrink-0 text-2xl font-black tracking-tight"
+          >
             Anamul<span className="text-cyan-400">.</span>
           </a>
 
-          <div className="hidden items-center gap-7 text-sm text-gray-300 lg:flex">
+          {/* Desktop Navigation */}
+          <div className="hidden items-center gap-5 text-sm text-gray-300 xl:flex">
             {navigation.map((item) => (
               <a
                 key={item.name}
                 href={item.href}
-                className="transition hover:text-cyan-300"
+                className="whitespace-nowrap transition hover:text-cyan-300"
               >
                 {item.name}
               </a>
             ))}
           </div>
 
+          {/* Desktop Contact Button */}
           <a
             href="#contact"
-            className="rounded-full border border-cyan-400/50 px-5 py-2 text-sm font-semibold text-cyan-300 transition hover:bg-cyan-400 hover:text-slate-950"
+            className="hidden rounded-full border border-cyan-400/50 px-5 py-2 text-sm font-semibold text-cyan-300 transition hover:bg-cyan-400 hover:text-slate-950 sm:inline-flex"
           >
             Let's Talk ↗
           </a>
+
+          {/* Mobile Navigation */}
+          <div className="relative xl:hidden">
+            <details className="group">
+              <summary
+                aria-label="Open navigation menu"
+                className="flex cursor-pointer list-none items-center gap-2 rounded-full border border-cyan-400/40 px-4 py-2 text-sm font-semibold text-cyan-300 transition hover:bg-cyan-400/10 [&::-webkit-details-marker]:hidden"
+              >
+                <span>Menu</span>
+                <span className="transition-transform group-open:rotate-180">
+                  ↓
+                </span>
+              </summary>
+
+              <div className="absolute right-0 top-full mt-3 w-64 rounded-2xl border border-white/10 bg-[#101729] p-3 shadow-2xl">
+                <div className="flex flex-col gap-1">
+                  {navigation.map((item) => (
+                    <a
+                      key={item.name}
+                      href={item.href}
+                      className="rounded-xl px-4 py-3 text-sm text-gray-300 transition hover:bg-cyan-400/10 hover:text-cyan-300"
+                    >
+                      {item.name}
+                    </a>
+                  ))}
+
+                  <a
+                    href="#contact"
+                    className="mt-2 rounded-xl bg-cyan-400 px-4 py-3 text-center text-sm font-bold text-slate-950 transition hover:bg-cyan-300"
+                  >
+                    Let's Talk ↗
+                  </a>
+                </div>
+              </div>
+            </details>
+          </div>
         </nav>
       </header>
+
 
       {/* HERO */}
       <section
