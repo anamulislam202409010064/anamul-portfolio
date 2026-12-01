@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "About Me",
   description:
-    "Get to know Anamul Islam — a Bangladeshi Software Engineering student, former youth leader, and international volunteer based in Kuala Lumpur, Malaysia.",
+    "Get to know Anamul Islam —  Software Engineering student, former youth leader, and international volunteer based in Kuala Lumpur, Malaysia.",
   alternates: { canonical: "/about" },
   openGraph: {
     title: "About Anamul Islam | My Story & Journey",
