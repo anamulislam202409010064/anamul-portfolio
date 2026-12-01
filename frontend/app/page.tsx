@@ -1,12 +1,12 @@
 
-import LiveDateTime from "./components/LiveDateTime";
 import Image from "next/image";
+import LiveDateTime from "./components/LiveDateTime";
 
 const resumePath = "/documents/Anamul_Islam_Resume.pdf";
 
 const navigation = [
   { name: "Home", href: "#home" },
-  { name: "About", href: "/about" },
+  { name: "About", href: "#about" },
   { name: "Skills", href: "#skills" },
   { name: "Projects", href: "#projects" },
   { name: "Experience", href: "#experience" },
@@ -206,6 +206,7 @@ export default function Home() {
               >
                 Explore My Work ↗
               </a>
+
               <a
                 href="#contact"
                 className="rounded-full border border-white/20 px-7 py-3.5 font-semibold transition hover:border-cyan-400 hover:text-cyan-300"
@@ -239,10 +240,12 @@ export default function Home() {
                 <p className="text-lg font-bold text-white">Malaysia</p>
                 <p>Currently Based</p>
               </div>
+
               <div>
                 <p className="text-lg font-bold text-white">Software</p>
                 <p>Engineering</p>
               </div>
+
               <div>
                 <p className="text-lg font-bold text-white">Technology</p>
                 <p>Leadership & Impact</p>
@@ -278,15 +281,20 @@ export default function Home() {
       </section>
 
       {/* ABOUT */}
-      <section id="about" className="border-t border-white/10 bg-[#0b1020] px-6 py-24">
+      <section
+        id="about"
+        className="scroll-mt-24 border-t border-white/10 bg-[#0b1020] px-6 py-24"
+      >
         <div className="mx-auto max-w-7xl">
           <div className="mb-16">
             <p className="mb-3 text-sm font-bold uppercase tracking-[0.3em] text-cyan-400">
               Get to know me
             </p>
+
             <h2 className="text-4xl font-black sm:text-5xl">
               More Than a <span className="text-cyan-300">CV.</span>
             </h2>
+
             <p className="mt-5 max-w-2xl leading-8 text-gray-400">
               My story is not defined by qualifications alone. It is shaped by
               learning, leadership, experiences, values, and the people I meet
@@ -300,9 +308,11 @@ export default function Home() {
               <p className="text-sm font-bold uppercase tracking-widest text-violet-300">
                 01 / My Biography
               </p>
+
               <h3 className="mt-4 text-3xl font-bold leading-snug">
                 Technology, leadership & a wider perspective.
               </h3>
+
               <div className="mt-7 h-1 w-20 rounded-full bg-gradient-to-r from-cyan-400 to-violet-500" />
             </div>
 
@@ -357,6 +367,7 @@ export default function Home() {
             <p className="text-sm font-bold uppercase tracking-widest text-cyan-300">
               02 / What I Care About
             </p>
+
             <h3 className="mt-4 text-3xl font-black sm:text-4xl">
               Values that guide my journey.
             </h3>
@@ -371,11 +382,14 @@ export default function Home() {
                     <span className="text-3xl text-cyan-200">
                       {item.symbol}
                     </span>
+
                     <span className="text-sm text-gray-500">
                       {item.number}
                     </span>
                   </div>
+
                   <h4 className="mt-7 text-xl font-bold">{item.title}</h4>
+
                   <p className="mt-3 text-sm leading-7 text-gray-400">
                     {item.description}
                   </p>
@@ -389,9 +403,11 @@ export default function Home() {
             <p className="text-sm font-bold uppercase tracking-widest text-violet-300">
               03 / What AI Says About Me
             </p>
+
             <h3 className="mt-4 text-3xl font-black sm:text-4xl">
               A different perspective.
             </h3>
+
             <p className="mt-4 max-w-2xl leading-8 text-gray-400">
               Different AI perspectives, reflecting the personality and
               qualities described in my profile.
@@ -407,11 +423,13 @@ export default function Home() {
                     <div className={`text-3xl ${ai.accent}`}>
                       {ai.symbol}
                     </div>
+
                     <div>
                       <h4 className="text-lg font-bold">{ai.name}</h4>
                       <p className={`text-sm ${ai.accent}`}>{ai.role}</p>
                     </div>
                   </div>
+
                   <p className="mt-5 leading-7 text-gray-300">
                     “{ai.description}”
                   </p>
@@ -446,8 +464,9 @@ export default function Home() {
               <div className="mt-8 max-w-4xl space-y-5 text-base leading-8 text-gray-300">
                 <p>
                   The certificates, projects, and achievements tell only part
-                  of my story. <strong className="text-white">Anamulfied</strong>{" "}
-                  represents who I am beyond the CV.
+                  of my story.{" "}
+                  <strong className="text-white">Anamulfied</strong> represents
+                  who I am beyond the CV.
                 </p>
 
                 <p>
@@ -487,6 +506,7 @@ export default function Home() {
                 <p className="text-xl font-bold text-white">
                   Welcome to Anamulfied.
                 </p>
+
                 <p className="mt-2 text-sm text-cyan-200">
                   A personal journey, shared to inspire yours.
                 </p>
@@ -497,14 +517,19 @@ export default function Home() {
       </section>
 
       {/* SKILLS */}
-      <section id="skills" className="px-6 py-24">
+      <section
+        id="skills"
+        className="scroll-mt-24 px-6 py-24"
+      >
         <div className="mx-auto max-w-7xl">
           <p className="text-sm font-bold uppercase tracking-[0.3em] text-cyan-400">
             My capabilities
           </p>
+
           <h2 className="mt-4 text-4xl font-black sm:text-5xl">
             Skills & <span className="text-cyan-300">Technologies.</span>
           </h2>
+
           <p className="mt-5 max-w-2xl leading-8 text-gray-400">
             Technologies and tools I have studied, used, or explored through
             academic learning and practical work.
@@ -517,6 +542,7 @@ export default function Home() {
                 className="rounded-2xl border border-white/10 bg-white/[0.03] p-7"
               >
                 <h3 className="text-lg font-bold">{group.title}</h3>
+
                 <div className="mt-6 flex flex-wrap gap-2">
                   {group.skills.map((skill) => (
                     <span
@@ -534,11 +560,15 @@ export default function Home() {
       </section>
 
       {/* PROJECTS */}
-      <section id="projects" className="border-t border-white/10 bg-[#0b1020] px-6 py-24">
+      <section
+        id="projects"
+        className="scroll-mt-24 border-t border-white/10 bg-[#0b1020] px-6 py-24"
+      >
         <div className="mx-auto max-w-7xl">
           <p className="text-sm font-bold uppercase tracking-[0.3em] text-cyan-400">
             Selected work
           </p>
+
           <h2 className="mt-4 text-4xl font-black sm:text-5xl">
             Projects & <span className="text-cyan-300">Ideas.</span>
           </h2>
@@ -546,14 +576,17 @@ export default function Home() {
           <div className="mt-12 grid gap-6 md:grid-cols-2">
             <article className="rounded-2xl border border-white/10 bg-white/[0.03] p-8 transition hover:border-cyan-400/40">
               <p className="text-sm text-cyan-300">Academic Project · 2023</p>
+
               <h3 className="mt-4 text-2xl font-bold">
                 Optimizing Software Performance Using Machine Learning
               </h3>
+
               <p className="mt-4 leading-7 text-gray-400">
                 An academic project exploring predictive models, Python,
                 TensorFlow, and optimization techniques to investigate
                 software performance.
               </p>
+
               <div className="mt-6 flex flex-wrap gap-2">
                 {["Python", "TensorFlow", "Machine Learning"].map((tag) => (
                   <span
@@ -568,14 +601,17 @@ export default function Home() {
 
             <article className="rounded-2xl border border-white/10 bg-white/[0.03] p-8 transition hover:border-cyan-400/40">
               <p className="text-sm text-cyan-300">Academic Project</p>
+
               <h3 className="mt-4 text-2xl font-bold">
                 Hotel Management & Booking System
               </h3>
+
               <p className="mt-4 leading-7 text-gray-400">
                 A bachelor-level project focused on a hotel management and
                 booking system, with planned role-based workflows for
                 administrators, staff, and managers.
               </p>
+
               <div className="mt-6 flex flex-wrap gap-2">
                 {["Software Engineering", "Web Application", "Database"].map(
                   (tag) => (
@@ -594,21 +630,29 @@ export default function Home() {
       </section>
 
       {/* EXPERIENCE */}
-      <section id="experience" className="px-6 py-24">
+      <section
+        id="experience"
+        className="scroll-mt-24 px-6 py-24"
+      >
         <div className="mx-auto max-w-7xl">
           <p className="text-sm font-bold uppercase tracking-[0.3em] text-cyan-400">
             My journey
           </p>
+
           <h2 className="mt-4 text-4xl font-black sm:text-5xl">
             Experience & <span className="text-cyan-300">Leadership.</span>
           </h2>
 
           <div className="mt-12 space-y-6">
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-8">
-              <p className="text-sm text-cyan-300">2024 – Present · Work Experience</p>
+              <p className="text-sm text-cyan-300">
+                2024 – Present · Work Experience
+              </p>
+
               <h3 className="mt-3 text-2xl font-bold">
                 Junior Executive — Aotrek Tourism Limited
               </h3>
+
               <p className="mt-4 leading-7 text-gray-400">
                 Experience in marketing strategy, market research, client
                 relationships, promotional activities, social media, and
@@ -618,9 +662,11 @@ export default function Home() {
 
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-8">
               <p className="text-sm text-violet-300">Past Leadership Role</p>
+
               <h3 className="mt-3 text-2xl font-bold">
                 Vice President — BYAM, City University Malaysia Chapter
               </h3>
+
               <p className="mt-4 leading-7 text-gray-400">
                 Previously served in a student leadership role, contributing
                 to student representation, welfare initiatives, and
@@ -630,9 +676,11 @@ export default function Home() {
 
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-8">
               <p className="text-sm text-cyan-300">2023 · Internship</p>
+
               <h3 className="mt-3 text-2xl font-bold">
                 Internship — DPDC
               </h3>
+
               <p className="mt-4 leading-7 text-gray-400">
                 Gained exposure to electrical distribution systems and
                 equipment, including transformers, motors, feeders, circuit
@@ -644,11 +692,15 @@ export default function Home() {
       </section>
 
       {/* ACTIVITIES */}
-      <section id="activities" className="border-t border-white/10 bg-[#0b1020] px-6 py-24">
+      <section
+        id="activities"
+        className="scroll-mt-24 border-t border-white/10 bg-[#0b1020] px-6 py-24"
+      >
         <div className="mx-auto max-w-7xl">
           <p className="text-sm font-bold uppercase tracking-[0.3em] text-cyan-400">
             Beyond academics
           </p>
+
           <h2 className="mt-4 text-4xl font-black sm:text-5xl">
             Activities & <span className="text-cyan-300">Engagement.</span>
           </h2>
@@ -656,6 +708,7 @@ export default function Home() {
           <div className="mt-12 grid gap-5 md:grid-cols-2">
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-7">
               <h3 className="text-xl font-bold">International Volunteering</h3>
+
               <p className="mt-3 leading-7 text-gray-400">
                 Participated as an international volunteer in various
                 international programs and initiatives.
@@ -663,7 +716,10 @@ export default function Home() {
             </div>
 
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-7">
-              <h3 className="text-xl font-bold">UIU Model United Nations Club</h3>
+              <h3 className="text-xl font-bold">
+                UIU Model United Nations Club
+              </h3>
+
               <p className="mt-3 leading-7 text-gray-400">
                 Served on the Logistics Team in 2021.
               </p>
@@ -671,13 +727,17 @@ export default function Home() {
 
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-7">
               <h3 className="text-xl font-bold">Scholarship Recognition</h3>
+
               <p className="mt-3 leading-7 text-gray-400">
                 Received a Study in India scholarship in 2023.
               </p>
             </div>
 
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-7">
-              <h3 className="text-xl font-bold">Cybersecurity Certification</h3>
+              <h3 className="text-xl font-bold">
+                Cybersecurity Certification
+              </h3>
+
               <p className="mt-3 leading-7 text-gray-400">
                 Cisco Academy Cybersecurity certificate, 2022.
               </p>
@@ -689,7 +749,7 @@ export default function Home() {
       {/* RESUME */}
       <section
         id="resume"
-        className="border-t border-white/10 px-6 py-24"
+        className="scroll-mt-24 border-t border-white/10 px-6 py-24"
       >
         <div className="mx-auto max-w-5xl">
           <div className="relative overflow-hidden rounded-[2rem] border border-cyan-400/20 bg-gradient-to-br from-[#12263b] via-[#11172b] to-[#24183b] p-8 text-center sm:p-14">
@@ -742,15 +802,22 @@ export default function Home() {
       </section>
 
       {/* CONTACT */}
-      <section id="contact" className="px-6 py-24">
+      <section
+        id="contact"
+        className="scroll-mt-24 px-6 py-24"
+      >
         <div className="mx-auto max-w-5xl rounded-[2rem] border border-cyan-400/20 bg-gradient-to-br from-cyan-500/10 via-blue-500/5 to-violet-500/10 px-8 py-16 text-center sm:px-16">
           <p className="text-sm font-bold uppercase tracking-[0.3em] text-cyan-300">
             Let's connect
           </p>
+
           <h2 className="mt-5 text-4xl font-black sm:text-5xl">
             Have an idea?
-            <span className="block text-cyan-300">Let's make it happen.</span>
+            <span className="block text-cyan-300">
+              Let's make it happen.
+            </span>
           </h2>
+
           <p className="mx-auto mt-6 max-w-2xl leading-8 text-gray-400">
             I am open to meaningful conversations, collaborations, learning
             opportunities, and ideas that create positive impact.
@@ -772,6 +839,7 @@ export default function Home() {
             >
               GitHub ↗
             </a>
+
             <a
               href="https://www.linkedin.com/in/islam-anamul/"
               target="_blank"
@@ -787,12 +855,11 @@ export default function Home() {
       {/* FOOTER */}
       <footer className="border-t border-white/10 px-6 py-10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 text-sm text-gray-500 sm:flex-row">
-          <p>
-            © 2026 Anamul Islam. All rights reserved.
-          </p>
+          <p>© 2026 Anamul Islam. All rights reserved.</p>
 
           <div className="flex flex-col items-center gap-2">
             <LiveDateTime />
+
             <p className="text-xs text-gray-500">
               Kuala Lumpur, Malaysia
             </p>

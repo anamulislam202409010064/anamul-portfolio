@@ -520,6 +520,7 @@ export default function AboutPage() {
       </section>
 
       {/* FOOTER */}
+            {/* FOOTER */}
       <footer className="border-t border-white/[0.08] bg-[#080b16] px-6 py-10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 sm:flex-row">
           <a href="/" className="text-xl font-black tracking-tight">
@@ -527,7 +528,7 @@ export default function AboutPage() {
           </a>
 
           <p className="text-center text-xs text-gray-500 sm:text-left">
-            © {new Date().getFullYear()} Anamul Islam. All rights reserved.
+            © 2026 Anamul Islam. All rights reserved.
           </p>
 
           <p className="text-xs text-gray-500">
