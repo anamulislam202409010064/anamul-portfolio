@@ -1,4 +1,5 @@
 
+import LiveDateTime from "./components/LiveDateTime";
 import Image from "next/image";
 
 const resumePath = "/documents/Anamul_Islam_Resume.pdf";
@@ -784,11 +785,19 @@ export default function Home() {
       </section>
 
       {/* FOOTER */}
-      <footer className="border-t border-white/10 px-6 py-8">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 text-sm text-gray-500 sm:flex-row">
+      <footer className="border-t border-white/10 px-6 py-10">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 text-sm text-gray-500 sm:flex-row">
           <p>
-            © {new Date().getFullYear()} Anamul Islam. All rights reserved.
+            © 2026 Anamul Islam. All rights reserved.
           </p>
+
+          <div className="flex flex-col items-center gap-2">
+            <LiveDateTime />
+            <p className="text-xs text-gray-500">
+              Kuala Lumpur, Malaysia
+            </p>
+          </div>
+
           <p>Designed with purpose. Built with curiosity.</p>
         </div>
       </footer>
