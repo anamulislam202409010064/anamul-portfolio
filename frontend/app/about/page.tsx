@@ -4,14 +4,12 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "About Me",
   description:
-    "Learn about Anamul Islam, a Bangladeshi Software Engineering student, former youth leader, and international volunteer based in Kuala Lumpur, Malaysia. Discover his biography, values, leadership journey, and Anamulfied.",
-  alternates: {
-    canonical: "/about",
-  },
+    "Get to know Anamul Islam — a Bangladeshi Software Engineering student, former youth leader, and international volunteer based in Kuala Lumpur, Malaysia.",
+  alternates: { canonical: "/about" },
   openGraph: {
-    title: "About Anamul Islam | Biography & Journey",
+    title: "About Anamul Islam | My Story & Journey",
     description:
-      "Discover Anamul Islam's story, values, leadership experiences, international volunteering, and journey beyond the CV.",
+      "A personal look into Anamul Islam's journey, experiences, values, and life beyond the CV.",
     url: "/about",
     type: "profile",
   },
@@ -20,11 +18,11 @@ export const metadata: Metadata = {
 const navigation = [
   { name: "Home", href: "/#home" },
   { name: "About", href: "/about" },
-  { name: "Skills", href: "/#skills" },
-  { name: "Projects", href: "/#projects" },
-  { name: "Experience", href: "/#experience" },
-  { name: "Activities", href: "/#activities" },
-  { name: "Contact", href: "/#contact" },
+  { name: "Skills", href: "/skills" },
+  { name: "Projects", href: "/projects" },
+  { name: "Experience", href: "/experience" },
+  { name: "Activities", href: "/activities" },
+  { name: "Contact", href: "/contact" },
 ];
 
 const careItems = [
@@ -32,7 +30,7 @@ const careItems = [
     number: "01",
     title: "Ethical Technology",
     description:
-      "Using technology responsibly and building solutions that create meaningful, positive change.",
+      "I believe technology should make life better, not simply make things more complicated. What matters to me is how responsibly we use it and who benefits from it.",
     symbol: "⌘",
     color: "from-blue-500/20 to-cyan-500/10",
     accent: "text-cyan-300",
@@ -41,7 +39,7 @@ const careItems = [
     number: "02",
     title: "Youth Empowerment",
     description:
-      "Encouraging young people to develop their potential, share ideas, and become future leaders.",
+      "Young people have ideas, potential, and perspectives that deserve to be heard. I value creating spaces where they can grow, contribute, and find their confidence.",
     symbol: "✦",
     color: "from-violet-500/20 to-fuchsia-500/10",
     accent: "text-violet-300",
@@ -50,7 +48,7 @@ const careItems = [
     number: "03",
     title: "Human Dignity & Equality",
     description:
-      "Believing in fairness, respect, equal opportunities, and the fundamental dignity of every person.",
+      "Everyone deserves respect, fairness, and equal opportunities. These are not just words to me; they are principles that should guide how we treat one another.",
     symbol: "♡",
     color: "from-rose-500/20 to-orange-500/10",
     accent: "text-rose-300",
@@ -59,7 +57,7 @@ const careItems = [
     number: "04",
     title: "Cross-Cultural Collaboration",
     description:
-      "Connecting people from different backgrounds through understanding, communication, and shared goals.",
+      "Living and connecting with people from different backgrounds has taught me how much we can learn from one another. Different perspectives make collaboration stronger.",
     symbol: "◎",
     color: "from-emerald-500/20 to-teal-500/10",
     accent: "text-emerald-300",
@@ -68,7 +66,7 @@ const careItems = [
     number: "05",
     title: "Community Development",
     description:
-      "Contributing to initiatives that support communities and create opportunities for others.",
+      "I find meaning in being part of something bigger than myself. Even a small contribution can make a difference when people work together for a shared purpose.",
     symbol: "↗",
     color: "from-amber-500/20 to-yellow-500/10",
     accent: "text-amber-300",
@@ -80,7 +78,7 @@ const aiPerspectives = [
     name: "ChatGPT",
     role: "The Strategic Thinker",
     description:
-      "Thinks strategically, carefully weighing long-term consequences before taking action.",
+      "Someone who likes to look beyond the immediate situation, think things through, and consider where today's decisions might lead tomorrow.",
     color: "border-emerald-400/20",
     accent: "text-emerald-300",
     symbol: "◈",
@@ -89,7 +87,7 @@ const aiPerspectives = [
     name: "Google Gemini",
     role: "The Values-Driven Individual",
     description:
-      "Strives to uphold truth, fairness, respect, and accountability in every action.",
+      "A person who places importance on honesty, fairness, respect, and taking responsibility for the things that matter.",
     color: "border-blue-400/20",
     accent: "text-blue-300",
     symbol: "✧",
@@ -98,7 +96,7 @@ const aiPerspectives = [
     name: "DeepSeek",
     role: "The Global-Minded Changemaker",
     description:
-      "Shows ambition to build global influence while creating meaningful impact and serving communities effectively.",
+      "Someone with a wider outlook, interested in connecting with the world while finding practical ways to contribute to communities.",
     color: "border-cyan-400/20",
     accent: "text-cyan-300",
     symbol: "⌘",
@@ -107,7 +105,7 @@ const aiPerspectives = [
     name: "Claude AI",
     role: "The Warm and Empathetic Personality",
     description:
-      "May initially appear intense or unapproachable, but is actually welcoming, understanding, and empathetic.",
+      "Someone who may come across as serious at first, but has a welcoming, understanding, and thoughtful side once you get to know him.",
     color: "border-orange-400/20",
     accent: "text-orange-300",
     symbol: "❋",
@@ -116,38 +114,43 @@ const aiPerspectives = [
 
 const biography = [
   <>
-    I am <strong className="text-white">Anamul Islam</strong>, a Bangladeshi
-    Software Engineering student, youth leader, and community-driven innovator
-    based in Kuala Lumpur, Malaysia.
+    Hello, I'm <strong className="text-white">Anamul Islam</strong>, a
+    Bangladeshi Software Engineering student currently based in Kuala Lumpur,
+    Malaysia. I'm interested in technology, but my curiosity has never been
+    limited to what happens behind a computer screen.
   </>,
   <>
-    My journey brings together technology, student leadership, international
-    experiences, and social impact. I am passionate about ethical innovation,
-    youth empowerment, cross-cultural engagement, and creating opportunities
-    for meaningful representation.
+    Over the years, I've found myself drawn to different experiences —
+    learning new technologies, getting involved in student leadership,
+    meeting people from different cultures, and taking part in initiatives
+    that bring communities together. Each experience has taught me something
+    different, and I'm still learning along the way.
   </>,
   <>
-    I previously served as the{" "}
+    One of the meaningful chapters of my journey was serving as the{" "}
     <strong className="text-cyan-300">
       Vice President of the Bangladesh Youth Alliance Malaysia (BYAM), City
       University Malaysia Chapter.
     </strong>{" "}
-    During this leadership journey, I contributed to initiatives focused on
-    student representation, student welfare, institutional dialogue, and
-    intercultural collaboration.
+    It gave me the opportunity to contribute to student representation,
+    student welfare, institutional dialogue, and intercultural collaboration.
+    More importantly, it helped me understand that leadership is not just
+    about holding a position; it's about listening, taking responsibility,
+    and making room for others.
   </>,
   <>
-    Beyond university leadership, I have participated in various international
-    programs and initiatives as an{" "}
+    I've also had opportunities to participate in international programs
+    and initiatives as an{" "}
     <strong className="text-violet-300">international volunteer.</strong>{" "}
-    These experiences have broadened my global perspective and strengthened my
-    commitment to social impact, human dignity, equality, and cross-cultural
-    collaboration.
+    Meeting people with different backgrounds and perspectives has helped me
+    see the world a little differently. It has strengthened my appreciation
+    for human dignity, equality, and the value of working together.
   </>,
   <>
-    I believe leadership is about empowering others, technology is a tool for
-    positive change, and meaningful progress begins when people from different
-    backgrounds come together with a shared purpose.
+    I'm still figuring things out, exploring new opportunities, and learning
+    from both successes and mistakes. I don't believe anyone has to have
+    everything perfectly planned. What matters to me is staying curious,
+    keeping an open mind, and moving forward with purpose.
   </>,
 ];
 
@@ -155,21 +158,15 @@ export default function AboutPage() {
   return (
     <main className="min-h-screen overflow-hidden bg-[#080b16] text-white selection:bg-cyan-400/30 selection:text-cyan-100">
       {/* NAVIGATION */}
-      
-      {/* NAVIGATION */}
       <header className="sticky top-0 z-50 border-b border-white/[0.08] bg-[#080b16]/90 backdrop-blur-2xl">
         <nav
           aria-label="Main navigation"
           className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8"
         >
-          <a
-            href="/"
-            className="shrink-0 text-2xl font-black tracking-tight"
-          >
+          <a href="/" className="shrink-0 text-2xl font-black tracking-tight">
             Anamul<span className="text-cyan-400">.</span>
           </a>
 
-          {/* Desktop Navigation */}
           <div className="hidden items-center gap-5 text-sm text-gray-400 xl:flex">
             {navigation.map((item) => (
               <a
@@ -177,9 +174,7 @@ export default function AboutPage() {
                 href={item.href}
                 aria-current={item.name === "About" ? "page" : undefined}
                 className={`whitespace-nowrap transition duration-300 hover:text-cyan-300 ${
-                  item.name === "About"
-                    ? "font-semibold text-cyan-300"
-                    : ""
+                  item.name === "About" ? "font-semibold text-cyan-300" : ""
                 }`}
               >
                 {item.name}
@@ -187,15 +182,13 @@ export default function AboutPage() {
             ))}
           </div>
 
-          {/* Desktop Contact */}
           <a
-            href="/#contact"
+            href="/contact"
             className="hidden rounded-full border border-cyan-400/40 bg-cyan-400/[0.06] px-5 py-2.5 text-sm font-semibold text-cyan-300 transition duration-300 hover:bg-cyan-400 hover:text-slate-950 sm:inline-flex"
           >
             Let's Talk ↗
           </a>
 
-          {/* Mobile Menu */}
           <div className="relative xl:hidden">
             <details className="group">
               <summary className="flex cursor-pointer list-none items-center gap-2 rounded-full border border-cyan-400/40 px-4 py-2.5 text-sm font-semibold text-cyan-300 [&::-webkit-details-marker]:hidden">
@@ -223,7 +216,7 @@ export default function AboutPage() {
                   ))}
 
                   <a
-                    href="/#contact"
+                    href="/contact"
                     className="mt-2 rounded-xl bg-cyan-400 px-4 py-3 text-center text-sm font-bold text-slate-950"
                   >
                     Let's Talk ↗
@@ -234,7 +227,6 @@ export default function AboutPage() {
           </div>
         </nav>
       </header>
-
 
       {/* HERO */}
       <section className="relative isolate overflow-hidden border-b border-white/[0.06] bg-[#0a1020] px-6 py-28 sm:py-36">
@@ -259,25 +251,26 @@ export default function AboutPage() {
 
           <div className="mt-8 flex max-w-3xl flex-col gap-6 sm:flex-row sm:items-start">
             <div className="h-1 w-16 shrink-0 rounded-full bg-gradient-to-r from-cyan-400 to-violet-500 sm:mt-4" />
-
             <p className="text-base leading-8 text-gray-400 sm:text-lg">
-              My story is not defined by qualifications alone. It is shaped by
-              learning, leadership, experiences, values, and the people I meet
-              along the way.
+              A little about who I am, what I care about, and the experiences
+              that have shaped me so far. Not just the qualifications on my
+              CV, but the person and the journey behind them.
             </p>
           </div>
 
           <div className="mt-12 flex flex-wrap gap-3">
-            {["Software Engineering", "Youth Leadership", "Global Experiences"].map(
-              (item) => (
-                <span
-                  key={item}
-                  className="rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-xs font-medium text-gray-300"
-                >
-                  {item}
-                </span>
-              )
-            )}
+            {[
+              "Software Engineering",
+              "Youth Leadership",
+              "Global Experiences",
+            ].map((item) => (
+              <span
+                key={item}
+                className="rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-xs font-medium text-gray-300"
+              >
+                {item}
+              </span>
+            ))}
           </div>
 
           <div className="mt-20 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-gray-500">
@@ -307,8 +300,8 @@ export default function AboutPage() {
               <div className="mt-8 h-1 w-20 rounded-full bg-gradient-to-r from-cyan-400 to-violet-500" />
 
               <p className="mt-8 max-w-sm text-sm leading-7 text-gray-500">
-                A journey shaped by curiosity, meaningful experiences, and a
-                desire to contribute beyond myself.
+                Still learning, still exploring, and always looking for ways
+                to make my experiences meaningful.
               </p>
 
               <div className="mt-10 rounded-2xl border border-white/10 bg-white/[0.025] p-5">
@@ -331,7 +324,6 @@ export default function AboutPage() {
                 {biography.map((paragraph, index) => (
                   <div key={index} className="group relative">
                     <span className="absolute -left-[35px] top-2 h-2 w-2 rounded-full border border-cyan-400/40 bg-[#080b16] transition group-hover:bg-cyan-400 sm:-left-[43px]" />
-
                     <p className="text-base leading-8 text-gray-400 sm:text-[17px]">
                       {paragraph}
                     </p>
@@ -344,8 +336,8 @@ export default function AboutPage() {
                   My Philosophy
                 </p>
                 <p className="mt-4 text-xl font-semibold leading-9 text-white sm:text-2xl">
-                  "Learn continuously. Lead with purpose. Create impact that
-                  matters."
+                  "Keep learning, stay grounded, and use what you know to make
+                  a difference."
                 </p>
               </div>
             </div>
@@ -361,7 +353,6 @@ export default function AboutPage() {
               <p className="text-xs font-bold uppercase tracking-[0.25em] text-cyan-300">
                 02 / What I Care About
               </p>
-
               <h2 className="mt-5 text-4xl font-black sm:text-5xl">
                 Values that guide
                 <br />
@@ -370,8 +361,8 @@ export default function AboutPage() {
             </div>
 
             <p className="max-w-md text-sm leading-7 text-gray-500">
-              The principles behind my decisions, the work I pursue, and the
-              kind of positive change I hope to contribute to.
+              These are the things I try to keep in mind, whether I'm learning,
+              working with others, or deciding what to get involved in.
             </p>
           </div>
 
@@ -384,9 +375,7 @@ export default function AboutPage() {
                 <div className="absolute -right-10 -top-10 h-36 w-36 rounded-full bg-white/[0.025] blur-2xl transition duration-500 group-hover:scale-150" />
 
                 <div className="relative flex items-center justify-between">
-                  <span
-                    className={`text-4xl ${item.accent} transition duration-300 group-hover:scale-110`}
-                  >
+                  <span className={`text-4xl ${item.accent} transition duration-300 group-hover:scale-110`}>
                     {item.symbol}
                   </span>
                   <span className="font-mono text-sm tracking-widest text-gray-500">
@@ -396,11 +385,9 @@ export default function AboutPage() {
 
                 <div className="relative mt-12">
                   <div className="mb-4 h-px w-10 bg-white/30 transition-all duration-300 group-hover:w-20 group-hover:bg-cyan-300" />
-
                   <h3 className="text-xl font-bold leading-snug text-white">
                     {item.title}
                   </h3>
-
                   <p className="mt-4 text-sm leading-7 text-gray-400">
                     {item.description}
                   </p>
@@ -418,17 +405,15 @@ export default function AboutPage() {
             <p className="text-xs font-bold uppercase tracking-[0.25em] text-violet-300">
               03 / What AI Says About Me
             </p>
-
             <h2 className="mt-5 text-4xl font-black sm:text-5xl">
               A different
               <br />
               <span className="text-gray-500">perspective.</span>
             </h2>
-
             <p className="mt-6 text-base leading-8 text-gray-400">
-              Different AI perspectives, reflecting the personality and
-              qualities described in my profile. Four interpretations, each
-              highlighting a different side of my journey.
+              It's interesting to see how different AI tools interpret the
+              same profile. Here are four perspectives, each highlighting a
+              different quality or side of my personality.
             </p>
           </div>
 
@@ -443,16 +428,11 @@ export default function AboutPage() {
                 </div>
 
                 <div className="flex items-center gap-5">
-                  <div
-                    className={`flex h-14 w-14 items-center justify-center rounded-2xl border border-white/10 bg-white/[0.04] text-3xl ${ai.accent}`}
-                  >
+                  <div className={`flex h-14 w-14 items-center justify-center rounded-2xl border border-white/10 bg-white/[0.04] text-3xl ${ai.accent}`}>
                     {ai.symbol}
                   </div>
-
                   <div>
-                    <h3 className="text-lg font-bold text-white">
-                      {ai.name}
-                    </h3>
+                    <h3 className="text-lg font-bold text-white">{ai.name}</h3>
                     <p className={`mt-1 text-sm font-medium ${ai.accent}`}>
                       {ai.role}
                     </p>
@@ -501,8 +481,7 @@ export default function AboutPage() {
               </div>
 
               <h2 className="mt-9 text-5xl font-black tracking-tight sm:text-7xl">
-                Anamul
-                <span className="text-cyan-300">fied.</span>
+                Anamul<span className="text-cyan-300">fied.</span>
               </h2>
 
               <p className="mt-5 text-lg font-medium tracking-wide text-violet-200 sm:text-xl">
@@ -513,42 +492,50 @@ export default function AboutPage() {
 
               <div className="mt-9 space-y-6 text-base leading-8 text-gray-300 sm:text-[17px]">
                 <p>
-                  The certificates, projects, and achievements tell only part
-                  of my story.{" "}
-                  <strong className="text-white">Anamulfied</strong> represents
-                  who I am beyond the CV.
+                  My CV can tell you where I've studied, what I've worked on,
+                  and the experiences I've collected. But it can't tell you
+                  everything. That's where{" "}
+                  <strong className="text-white">Anamulfied</strong> comes in.
+                  It's my way of sharing the person and experiences behind
+                  those achievements.
                 </p>
 
                 <p>
-                  It began with a simple problem: I wanted to study abroad,
-                  but I had no idea where to start. I searched the internet,
-                  asked countless questions, and often felt that the right
-                  information was always just out of reach.
+                  The idea started with a familiar challenge: I wanted to
+                  study abroad, but I didn't really know where to begin. I
+                  spent time searching online, asking questions, comparing
+                  information, and trying to figure out which advice I could
+                  actually trust. Sometimes the information was confusing;
+                  sometimes it was difficult to find what I really needed.
                 </p>
 
                 <p>
-                  Over time, I found my way through research, personal
-                  experience, mistakes, and continuous learning. Anamulfied
-                  was born from that journey.
+                  Eventually, I started finding my own way through research,
+                  personal experiences, mistakes, and plenty of learning.
+                  Along the way, I realised that the things I was discovering
+                  might also help someone else. That thought became the
+                  beginning of Anamulfied.
                 </p>
 
                 <p>
-                  This isn't a place for perfect guides or unrealistic success
-                  stories. It's where I share what actually worked, what
-                  didn't, and the lessons I learned along the way.
+                  I don't want this to be a place filled with perfect-sounding
+                  success stories or advice that only works on paper. I'd
+                  rather share what I experienced, what helped me, what didn't
+                  go as planned, and what I learned from it.
                 </p>
 
                 <p>
-                  From studying abroad, visas, scholarships, and career
-                  opportunities to travel, personal insights, reflections, and
-                  the experiences that continue shaping my life, everything
-                  here comes from real experiences rather than theory.
+                  The topics are not limited to one area. From studying
+                  abroad, visas, scholarships, and career opportunities to
+                  travel, personal reflections, and everyday lessons, I want
+                  to share useful insights drawn from real experiences.
                 </p>
 
                 <p>
-                  If your dreams are still taking shape and you're wondering
-                  where to begin, I hope my journey helps make your path a
-                  little clearer.
+                  If you're at the beginning of your own journey, trying to
+                  make sense of your options, or simply looking for a little
+                  direction, I hope something I share can make your next step
+                  easier.
                 </p>
               </div>
 
@@ -556,13 +543,12 @@ export default function AboutPage() {
                 <p className="text-xs font-bold uppercase tracking-[0.2em] text-cyan-300">
                   A message to you
                 </p>
-
                 <p className="mt-4 text-2xl font-bold leading-relaxed text-white sm:text-3xl">
                   Welcome to Anamulfied.
                 </p>
-
                 <p className="mt-3 text-sm leading-7 text-gray-400">
-                  A personal journey, shared to inspire yours.
+                  My experiences, lessons, and stories — shared in the hope
+                  that they might help you with yours.
                 </p>
               </div>
             </div>
@@ -571,17 +557,14 @@ export default function AboutPage() {
       </section>
 
       {/* FOOTER */}
-            {/* FOOTER */}
       <footer className="border-t border-white/[0.08] bg-[#080b16] px-6 py-10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 sm:flex-row">
           <a href="/" className="text-xl font-black tracking-tight">
             Anamul<span className="text-cyan-400">.</span>
           </a>
-
           <p className="text-center text-xs text-gray-500 sm:text-left">
             © 2026 Anamul Islam. All rights reserved.
           </p>
-
           <p className="text-xs text-gray-500">
             Designed with purpose. Built with curiosity.
           </p>
