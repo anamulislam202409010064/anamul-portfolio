@@ -1,4 +1,7 @@
 
+"use client";
+
+import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import LiveDateTime from "./components/LiveDateTime";
@@ -53,15 +56,11 @@ const homeCards = [
     subtitle: "Skills and experience so far",
     href: "/resume",
   },
-  {
-    icon: "🤝",
-    title: "Get in Touch",
-    subtitle: "Let's connect and collaborate",
-    href: "/contact",
-  },
 ];
 
 export default function Home() {
+  const [showContact, setShowContact] = useState(false);
+
   return (
     <main className="min-h-screen overflow-x-hidden bg-[#050507] text-[#f2f2f4]">
 
@@ -245,6 +244,87 @@ export default function Home() {
 
             </Link>
           ))}
+
+          {/* GET IN TOUCH CARD */}
+          <div className="relative">
+
+            <button
+              type="button"
+              onClick={() => setShowContact(!showContact)}
+              aria-expanded={showContact}
+              className="group relative flex min-h-[154px] w-full flex-col items-center justify-center overflow-hidden rounded-2xl border border-white/[0.08] bg-[#19191d] px-5 py-7 text-center shadow-[0_8px_28px_rgba(0,0,0,0.22)] transition duration-300 hover:-translate-y-1 hover:border-violet-400/30 hover:bg-[#1d1d24]"
+            >
+
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-blue-500/[0.10] blur-3xl transition group-hover:bg-blue-500/[0.20]"
+              />
+
+              <span className="relative text-4xl">
+                🤝
+              </span>
+
+              <h2 className="relative mt-4 text-xl font-medium text-white">
+                Get in Touch
+              </h2>
+
+              <p className="relative mt-2 text-sm text-[#9999a5]">
+                Let's connect and collaborate
+              </p>
+
+              <span className="absolute right-5 top-5 text-sm text-violet-300">
+                {showContact ? "−" : "+"}
+              </span>
+
+            </button>
+
+            {/* SOCIAL CONTACT DROPDOWN */}
+            {showContact && (
+              <div className="absolute bottom-full left-1/2 z-40 mb-3 flex -translate-x-1/2 items-center gap-3 rounded-2xl border border-white/10 bg-[#17171c] p-3 shadow-[0_12px_40px_rgba(0,0,0,0.5)]">
+
+                {/* GitHub */}
+                <a
+                  href="https://github.com/anamulislam202409010064"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="GitHub"
+                  title="GitHub"
+                  className="flex h-12 w-12 items-center justify-center rounded-xl bg-white/[0.05] text-white transition hover:bg-violet-500/20 hover:text-violet-300"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" className="h-6 w-6">
+                    <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.05c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.93.1-.72.39-1.21.7-1.49-2.47-.28-5.07-1.24-5.07-5.5 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.56 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.78 1.15 3 0 4.27-2.6 5.21-5.08 5.49.4.35.75 1.02.75 2.06V22c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 .9Z" />
+                  </svg>
+                </a>
+
+                {/* LinkedIn */}
+                <a
+                  href="https://www.linkedin.com/in/islam-anamul/"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="LinkedIn"
+                  title="LinkedIn"
+                  className="flex h-12 w-12 items-center justify-center rounded-xl bg-white/[0.05] text-xl font-bold text-white transition hover:bg-violet-500/20 hover:text-violet-300"
+                >
+                  in
+                </a>
+
+                {/* Email */}
+                <a
+                  href="mailto:contact.islamanamul@gmail.com"
+                  aria-label="Email"
+                  title="Email"
+                  className="flex h-12 w-12 items-center justify-center rounded-xl bg-white/[0.05] text-white transition hover:bg-violet-500/20 hover:text-violet-300"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" className="h-6 w-6">
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="m3 7 9 6 9-6" />
+                  </svg>
+                </a>
+
+              </div>
+            )}
+
+          </div>
 
         </div>
       </section>
