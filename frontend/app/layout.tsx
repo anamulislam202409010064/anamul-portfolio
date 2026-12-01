@@ -24,12 +24,13 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Explore Anamul Islam's portfolio — Software Engineering student, youth leader, international volunteer, and community-driven innovator based in Kuala Lumpur, Malaysia.",
+    "Explore the official portfolio of Anamul Islam, a Software Engineering student, youth leader, international volunteer, and community-driven innovator based in Kuala Lumpur, Malaysia.",
 
   keywords: [
     "Anamul Islam",
     "Anamul Islam Portfolio",
     "Anamul Islam Malaysia",
+    "Anamul Islam Official Website",
     "Software Engineering Student",
     "Youth Leader",
     "International Volunteer",
@@ -38,7 +39,7 @@ export const metadata: Metadata = {
     "Kuala Lumpur",
   ],
 
-  authors: [{ name: "Anamul Islam" }],
+  authors: [{ name: "Anamul Islam", url: siteUrl }],
   creator: "Anamul Islam",
   publisher: "Anamul Islam",
 
@@ -50,8 +51,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: siteUrl,
-    siteName: "Anamul Islam Portfolio",
-    title: "Anamul Islam | Software Engineering Student & Youth Leader",
+    siteName: "Anamul Islam",
+    title: "Anamul Islam | Official Personal Portfolio",
     description:
       "Discover Anamul Islam's journey in software engineering, youth leadership, international volunteering, and community innovation.",
     images: [
@@ -59,16 +60,16 @@ export const metadata: Metadata = {
         url: "/images/anamul-profile.png",
         width: 1200,
         height: 630,
-        alt: "Anamul Islam - Personal Portfolio",
+        alt: "Anamul Islam - Official Personal Portfolio",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Anamul Islam | Personal Portfolio",
+    title: "Anamul Islam | Official Personal Portfolio",
     description:
-      "Software Engineering Student, Youth Leader, and Community-driven Innovator.",
+      "Software Engineering Student, Youth Leader, and International Volunteer.",
     images: ["/images/anamul-profile.png"],
   },
 
@@ -108,8 +109,9 @@ const structuredData = {
     {
       "@type": "WebSite",
       "@id": `${siteUrl}/#website`,
-      url: siteUrl,
-      name: "Anamul Islam Portfolio",
+      name: "Anamul Islam",
+      alternateName: "Anamul Islam Portfolio",
+      url: `${siteUrl}/`,
       publisher: {
         "@id": `${siteUrl}/#person`,
       },
