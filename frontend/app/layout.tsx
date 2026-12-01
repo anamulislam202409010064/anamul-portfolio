@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const siteUrl = "https://anamul-portfolio-six.vercel.app";
+const siteUrl = "https://anamulislam.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -24,17 +24,17 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Explore the portfolio of Anamul Islam, a Bangladeshi Software Engineering student, youth leader, international volunteer, and community-driven innovator based in Kuala Lumpur, Malaysia.",
+    "Explore Anamul Islam's portfolio — Software Engineering student, youth leader, international volunteer, and community-driven innovator based in Kuala Lumpur, Malaysia.",
 
   keywords: [
     "Anamul Islam",
     "Anamul Islam Portfolio",
+    "Anamul Islam Malaysia",
     "Software Engineering Student",
     "Youth Leader",
     "International Volunteer",
     "Bangladeshi Student in Malaysia",
     "Web Developer",
-    "Community-driven Innovator",
     "Kuala Lumpur",
   ],
 
@@ -78,18 +78,64 @@ export const metadata: Metadata = {
     googleBot: {
       index: true,
       follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
     },
   },
 
   category: "technology",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": `${siteUrl}/#person`,
+      name: "Anamul Islam",
+      url: siteUrl,
+      image: `${siteUrl}/images/anamul-profile.png`,
+      jobTitle: "Software Engineering Student",
+      description:
+        "Software Engineering student, youth leader, and international volunteer based in Kuala Lumpur, Malaysia.",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Kuala Lumpur",
+        addressCountry: "MY",
+      },
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${siteUrl}/#website`,
+      url: siteUrl,
+      name: "Anamul Islam Portfolio",
+      publisher: {
+        "@id": `${siteUrl}/#person`,
+      },
+    },
+  ],
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
     <html
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
+          }}
+        />
+      </head>
+
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
