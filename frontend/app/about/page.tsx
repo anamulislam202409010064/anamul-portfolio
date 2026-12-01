@@ -1,10 +1,11 @@
 
 import type { Metadata } from "next";
+import AiPerspectiveSlider from "./AiPerspectiveSlider";
 
 export const metadata: Metadata = {
   title: "About Me",
   description:
-    "Get to know Anamul Islam —  Software Engineering student, former youth leader, and international volunteer based in Kuala Lumpur, Malaysia.",
+    "Get to know Anamul Islam — Software Engineering student, former youth leader, and international volunteer based in Kuala Lumpur, Malaysia.",
   alternates: { canonical: "/about" },
   openGraph: {
     title: "About Anamul Islam | My Story & Journey",
@@ -79,7 +80,7 @@ const aiPerspectives = [
     role: "The Strategic Thinker",
     description:
       "Someone who likes to look beyond the immediate situation, think things through, and consider where today's decisions might lead tomorrow.",
-    color: "border-emerald-400/20",
+    color: "border-emerald-400/30",
     accent: "text-emerald-300",
     symbol: "◈",
   },
@@ -88,7 +89,7 @@ const aiPerspectives = [
     role: "The Values-Driven Individual",
     description:
       "A person who places importance on honesty, fairness, respect, and taking responsibility for the things that matter.",
-    color: "border-blue-400/20",
+    color: "border-blue-400/30",
     accent: "text-blue-300",
     symbol: "✧",
   },
@@ -97,7 +98,7 @@ const aiPerspectives = [
     role: "The Global-Minded Changemaker",
     description:
       "Someone with a wider outlook, interested in connecting with the world while finding practical ways to contribute to communities.",
-    color: "border-cyan-400/20",
+    color: "border-cyan-400/30",
     accent: "text-cyan-300",
     symbol: "⌘",
   },
@@ -106,7 +107,7 @@ const aiPerspectives = [
     role: "The Warm and Empathetic Personality",
     description:
       "Someone who may come across as serious at first, but has a welcoming, understanding, and thoughtful side once you get to know him.",
-    color: "border-orange-400/20",
+    color: "border-orange-400/30",
     accent: "text-orange-300",
     symbol: "❋",
   },
@@ -115,9 +116,9 @@ const aiPerspectives = [
 const biography = [
   <>
     Hello, I'm <strong className="text-white">Anamul Islam</strong>, a
-    Bangladeshi Software Engineering student currently based in Kuala Lumpur,
-    Malaysia. I'm interested in technology, but my curiosity has never been
-    limited to what happens behind a computer screen.
+    Software Engineering student currently based in Kuala Lumpur, Malaysia.
+    I'm interested in technology, but my curiosity has never been limited to
+    what happens behind a computer screen.
   </>,
   <>
     Over the years, I've found myself drawn to different experiences —
@@ -156,7 +157,22 @@ const biography = [
 
 export default function AboutPage() {
   return (
-    <main className="min-h-screen overflow-hidden bg-[#080b16] text-white selection:bg-cyan-400/30 selection:text-cyan-100">
+    <main className="relative min-h-screen overflow-hidden bg-[#080b16] text-white selection:bg-cyan-400/30 selection:text-cyan-100">
+      {/* STAR BACKGROUND */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none fixed inset-0 -z-0 opacity-50"
+        style={{
+          backgroundImage: `
+            radial-gradient(1px 1px at 20px 30px, rgba(255,255,255,.55), transparent),
+            radial-gradient(1px 1px at 80px 120px, rgba(103,232,249,.45), transparent),
+            radial-gradient(1px 1px at 160px 70px, rgba(255,255,255,.4), transparent),
+            radial-gradient(1px 1px at 230px 180px, rgba(167,139,250,.4), transparent)
+          `,
+          backgroundSize: "280px 220px",
+        }}
+      />
+
       {/* NAVIGATION */}
       <header className="sticky top-0 z-50 border-b border-white/[0.08] bg-[#080b16]/90 backdrop-blur-2xl">
         <nav
@@ -229,7 +245,7 @@ export default function AboutPage() {
       </header>
 
       {/* HERO */}
-      <section className="relative isolate overflow-hidden border-b border-white/[0.06] bg-[#0a1020] px-6 py-28 sm:py-36">
+      <section className="relative isolate overflow-hidden border-b border-white/[0.06] bg-[#0a1020]/80 px-6 py-28 sm:py-36">
         <div className="pointer-events-none absolute -right-32 -top-20 -z-10 h-[450px] w-[450px] rounded-full bg-cyan-500/[0.10] blur-[130px]" />
         <div className="pointer-events-none absolute -bottom-40 -left-32 -z-10 h-[400px] w-[400px] rounded-full bg-violet-600/[0.12] blur-[130px]" />
 
@@ -281,7 +297,7 @@ export default function AboutPage() {
       </section>
 
       {/* SECTION 01 - BIOGRAPHY */}
-      <section className="px-6 py-24 sm:py-32">
+      <section className="relative px-6 py-24 sm:py-32">
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-14 lg:grid-cols-[0.75fr_1.25fr] lg:gap-20">
             <div className="lg:sticky lg:top-32 lg:h-fit">
@@ -310,9 +326,6 @@ export default function AboutPage() {
                 </p>
                 <p className="mt-2 text-lg font-bold text-white">
                   Kuala Lumpur, Malaysia
-                </p>
-                <p className="mt-1 text-sm text-gray-500">
-                  Originally from Bangladesh
                 </p>
               </div>
             </div>
@@ -346,7 +359,7 @@ export default function AboutPage() {
       </section>
 
       {/* SECTION 02 - WHAT I CARE ABOUT */}
-      <section className="border-y border-white/[0.06] bg-[#0b1020] px-6 py-24 sm:py-32">
+      <section className="relative border-y border-white/[0.06] bg-[#0b1020]/80 px-6 py-24 sm:py-32">
         <div className="mx-auto max-w-7xl">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <div>
@@ -398,60 +411,25 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* SECTION 03 - AI PERSPECTIVES */}
-      <section className="px-6 py-24 sm:py-32">
+      {/* SECTION 03 - AI PERSPECTIVES SLIDER */}
+      <section className="relative px-6 py-24 sm:py-32">
         <div className="mx-auto max-w-7xl">
           <div className="max-w-2xl">
             <p className="text-xs font-bold uppercase tracking-[0.25em] text-violet-300">
-              03 / What AI Says About Me
+              03 / A Different Perspective
             </p>
             <h2 className="mt-5 text-4xl font-black sm:text-5xl">
-              A different
+              What AI Says
               <br />
-              <span className="text-gray-500">perspective.</span>
+              <span className="text-gray-500">About Me.</span>
             </h2>
             <p className="mt-6 text-base leading-8 text-gray-400">
-              It's interesting to see how different AI tools interpret the
-              same profile. Here are four perspectives, each highlighting a
-              different quality or side of my personality.
+              Four AI tools, four different perspectives. Explore each slide
+              to see how they interpret different sides of my personality.
             </p>
           </div>
 
-          <div className="mt-14 grid gap-5 md:grid-cols-2">
-            {aiPerspectives.map((ai, index) => (
-              <div
-                key={ai.name}
-                className={`group relative overflow-hidden rounded-3xl border ${ai.color} bg-white/[0.025] p-7 transition duration-500 hover:-translate-y-1 hover:bg-white/[0.05] sm:p-9`}
-              >
-                <div className="absolute right-6 top-5 font-mono text-xs text-gray-600">
-                  0{index + 1}
-                </div>
-
-                <div className="flex items-center gap-5">
-                  <div className={`flex h-14 w-14 items-center justify-center rounded-2xl border border-white/10 bg-white/[0.04] text-3xl ${ai.accent}`}>
-                    {ai.symbol}
-                  </div>
-                  <div>
-                    <h3 className="text-lg font-bold text-white">{ai.name}</h3>
-                    <p className={`mt-1 text-sm font-medium ${ai.accent}`}>
-                      {ai.role}
-                    </p>
-                  </div>
-                </div>
-
-                <div className="mt-8 border-l-2 border-white/10 pl-5">
-                  <p className="text-base leading-8 text-gray-300">
-                    "{ai.description}"
-                  </p>
-                </div>
-
-                <div className="mt-7 h-px w-full bg-gradient-to-r from-white/10 to-transparent" />
-                <p className="mt-4 text-xs uppercase tracking-widest text-gray-600">
-                  An AI perspective
-                </p>
-              </div>
-            ))}
-          </div>
+          <AiPerspectiveSlider items={aiPerspectives} />
 
           <p className="mt-7 max-w-3xl text-xs leading-6 text-gray-500">
             Note: These are illustrative AI-generated perspectives based on
@@ -462,7 +440,7 @@ export default function AboutPage() {
       </section>
 
       {/* SECTION 04 - ANAMULFIED */}
-      <section className="border-t border-white/[0.06] bg-[#0b1020] px-6 py-24 sm:py-32">
+      <section className="relative border-t border-white/[0.06] bg-[#0b1020]/80 px-6 py-24 sm:py-32">
         <div className="mx-auto max-w-7xl">
           <div className="relative overflow-hidden rounded-[2rem] border border-cyan-400/20 bg-gradient-to-br from-[#10263a] via-[#11172b] to-[#211735] p-8 sm:p-12 lg:p-16">
             <div className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-cyan-400/[0.10] blur-[100px]" />
@@ -557,7 +535,7 @@ export default function AboutPage() {
       </section>
 
       {/* FOOTER */}
-      <footer className="border-t border-white/[0.08] bg-[#080b16] px-6 py-10">
+      <footer className="relative border-t border-white/[0.08] bg-[#080b16] px-6 py-10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 sm:flex-row">
           <a href="/" className="text-xl font-black tracking-tight">
             Anamul<span className="text-cyan-400">.</span>
