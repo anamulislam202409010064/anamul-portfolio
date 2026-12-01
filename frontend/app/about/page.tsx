@@ -1,7 +1,7 @@
 
 import type { Metadata } from "next";
 import Link from "next/link";
-import AboutSlides from "./AboutSlides";
+import AboutSlides from "./AiPerspectiveSlider";
 
 export const metadata: Metadata = {
   title: "About Me",

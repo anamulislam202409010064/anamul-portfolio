@@ -36,7 +36,6 @@ const slides = [
 
 export default function AboutSlides() {
   const [active, setActive] = useState(0);
-
   const current = slides[active];
 
   function previous() {
@@ -53,25 +52,17 @@ export default function AboutSlides() {
         <span className="text-sm font-medium text-cyan-400">
           {current.number} / 04
         </span>
-
-        <span className="text-xs text-gray-500">
-          AI Perspective
-        </span>
+        <span className="text-xs text-gray-500">AI Perspective</span>
       </div>
 
       <div className="mt-10 min-h-[210px]" key={current.name}>
-        <p className="text-sm text-gray-500">
-          Perspective from
-        </p>
-
+        <p className="text-sm text-gray-500">Perspective from</p>
         <h3 className="mt-3 text-3xl font-bold text-white sm:text-4xl">
           {current.name}
         </h3>
-
         <p className="mt-3 text-base font-medium text-cyan-300">
           {current.role}
         </p>
-
         <p className="mt-7 max-w-3xl text-base leading-8 text-gray-300">
           "{current.description}"
         </p>
