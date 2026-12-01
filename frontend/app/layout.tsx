@@ -100,6 +100,12 @@ const structuredData = {
       jobTitle: "Software Engineering Student",
       description:
         "Software Engineering student, youth leader, and international volunteer based in Kuala Lumpur, Malaysia.",
+
+      sameAs: [
+        "https://github.com/anamulislam202409010064",
+        "https://www.linkedin.com/in/islam-anamul/",
+      ],
+
       address: {
         "@type": "PostalAddress",
         addressLocality: "Kuala Lumpur",
