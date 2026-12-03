@@ -96,17 +96,19 @@ const structuredData = {
       "@id": `${siteUrl}/#person`,
       name: "Anamul Islam",
       url: siteUrl,
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": `${siteUrl}/`,
+      },
       image: `${siteUrl}/images/anamul-profile.png`,
       jobTitle: "Software Engineering Student",
       description:
         "Software Engineering student, youth leader, and international volunteer based in Kuala Lumpur, Malaysia.",
-
       sameAs: [
         "https://github.com/anamulislam202409010064",
         "https://www.linkedin.com/in/islam-anamul/",
         "https://www.facebook.com/profile.php?id=61594879792957",
       ],
-
       address: {
         "@type": "PostalAddress",
         addressLocality: "Kuala Lumpur",
@@ -117,8 +119,8 @@ const structuredData = {
       "@type": "WebSite",
       "@id": `${siteUrl}/#website`,
       name: "Anamul Islam",
-      alternateName: "Anamul Islam Portfolio",
-      url: `${siteUrl}/`,
+      url: siteUrl,
+      inLanguage: "en",
       publisher: {
         "@id": `${siteUrl}/#person`,
       },
